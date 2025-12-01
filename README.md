@@ -1,6 +1,6 @@
 <!-- utils-com/.github → README.md (Enhanced About Section Integration) -->
 <div align="center">
-  <img src="https://utils.com/og.png](https://utils.com/static/imgs/utils.png" alt="utils.com – The digital Swiss Army knife for everyone" style="border-radius:12px; width:100%; max-width:1200px; height:auto;">
+  <img src="https://utils.com/static/imgs/utils.png" alt="utils.com – The digital Swiss Army knife for everyone" style="border-radius:12px; width:100%; max-width:1200px; height:auto;">
 </div>
 
 # utils.com
